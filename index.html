@@ -1,176 +1,216 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" data-phare="jour">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-<title>Harrison Bageya Kimbembi, étudiant en cybersécurité</title>
-<meta name="description" content="Portfolio de Harrison Bageya Kimbembi, étudiant en informatique à l'UPC (Kinshasa), en recherche de stage en cybersécurité.">
-<meta property="og:title" content="Harrison Bageya Kimbembi">
-<meta property="og:description" content="Étudiant en informatique, en recherche de stage en cybersécurité.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Harrison Bageya, étudiant en sécurité informatique</title>
+<meta name="description" content="Harrison Bageya Kimbembi, étudiant en sécurité informatique à l'UPC (Kinshasa), cherche un stage pour protéger les ordinateurs et les données d'une entreprise.">
+<meta property="og:title" content="Harrison Bageya, futur gardien de vos systèmes">
+<meta property="og:description" content="Étudiant en sécurité informatique, en recherche de stage.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0d1719">
+<meta property="og:url" content="https://lemillion24.github.io/">
+<meta property="og:image" content="https://lemillion24.github.io/img/apercu.jpg">
+<meta name="theme-color" content="#5d84bb">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cantarell.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
+<a class="skip" href="#questions">Aller au contenu</a>
 
-<nav class="bar" aria-label="Sections">
-  <a class="brand" href="#top">harrison@upc:~$</a>
-  <ul>
-    <li><a href="#projets">projets</a></li>
-    <li><a href="#jeux">jeux</a></li>
-    <li><a href="#parcours">parcours</a></li>
-    <li><a href="#competences">compétences</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
-</nav>
+<header class="hero" id="top">
+  <picture class="scene jour">
+    <source media="(max-width: 760px)" srcset="img/phare-jour-mobile.webp" width="1080" height="1500">
+    <img src="img/phare-jour.webp" width="2000" height="1125" fetchpriority="high" alt="Un phare rouge et blanc sur une île flottante, entouré de sapins, avec une petite maison à ses pieds">
+  </picture>
+  <picture class="scene nuit" aria-hidden="true">
+    <source media="(max-width: 760px)" srcset="img/phare-nuit-mobile.webp" width="1080" height="1500">
+    <img src="img/phare-nuit.webp" width="2000" height="1125" fetchpriority="low" decoding="async" alt="">
+  </picture>
+  <svg class="faisceau large" viewBox="0 0 2400 1350" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="rayon"><stop offset="0" stop-color="#ffe9a3" stop-opacity=".7"/><stop offset=".35" stop-color="#ffe9a3" stop-opacity=".28"/><stop offset="1" stop-color="#ffe9a3" stop-opacity="0"/></linearGradient>
+      <radialGradient id="halo"><stop offset="0" stop-color="#fff0b8" stop-opacity=".75"/><stop offset=".4" stop-color="#ffd35c" stop-opacity=".25"/><stop offset="1" stop-color="#ffd35c" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g transform="translate(1708 366)">
+      <circle r="300" fill="url(#halo)"/>
+      <g class="tour"><path d="M0-22 1500-210V210L0 22Z" fill="url(#rayon)"/></g>
+      <g class="tour oppose"><path d="M0-22 1500-210V210L0 22Z" fill="url(#rayon)"/></g>
+    </g>
+  </svg>
+  <svg class="faisceau etroit" viewBox="0 0 1080 1500" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g transform="translate(532 687)">
+      <circle r="230" fill="url(#halo)"/>
+      <g class="tour"><path d="M0-18 900-140V140L0 18Z" fill="url(#rayon)"/></g>
+      <g class="tour oppose"><path d="M0-18 900-140V140L0 18Z" fill="url(#rayon)"/></g>
+    </g>
+  </svg>
 
-<main id="contenu">
-  <section class="hero" id="top">
-    <div class="intro">
-      <h1>Harrison Bageya Kimbembi</h1>
-      <p class="lead">Étudiant en informatique, je m'entraîne au pentest et je code mes propres outils de sécurité sous Linux.</p>
-      <p>Je cherche un <strong>stage en cybersécurité</strong>&nbsp;: audit, défense des systèmes ou développement sécurisé.</p>
-      <p class="actions">
-        <a class="btn primary" href="CV-Harrison-Bageya.pdf">Voir mon CV (PDF)</a>
-        <a class="btn" href="mailto:harrissonbageya85@gmail.com">M'écrire</a>
-      </p>
+  <nav aria-label="Sections">
+    <a href="#questions">Ce que je fais</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="accroche">
+    <h1>Harrison Bageya, futur gardien de vos systèmes</h1>
+    <p>Étudiant en sécurité informatique à Kinshasa, je cherche un <strong>stage</strong> pour aider une entreprise à protéger ses ordinateurs et ses données.</p>
+    <div class="actions">
+      <a class="btn fort" href="mailto:harrissonbageya85@gmail.com">Me contacter</a>
+      <a class="btn" href="CV-Harrison-Bageya.pdf">Voir mon CV</a>
     </div>
+  </div>
 
-    <div class="term" id="terminal" role="group" aria-label="Terminal interactif">
-      <div class="out" id="sortie" role="log" aria-live="polite" tabindex="0" aria-label="Sortie du terminal">
-        <p class="cmd">whoami</p>
-        <p>harrison, étudiant en L4 à l'UPC, Kinshasa</p>
-        <p class="cmd">ls</p>
-        <p>projets  jeux  parcours  competences  contact  cv</p>
+  <button class="interrupteur" id="interrupteur" type="button" hidden>Allumer le phare</button>
+</header>
+
+<main>
+  <section id="questions">
+    <h2>Les questions que se pose une entreprise</h2>
+    <dl class="questions">
+      <div>
+        <dt>Qui a accès à quoi&nbsp;?</dt>
+        <dd>Je crée les comptes, je range les utilisateurs par groupes et je règle leurs droits. Chacun accède à ce dont il a besoin, et à rien de plus. Je l'ai fait pendant mon stage chez Vodacom Congo.</dd>
       </div>
-      <form id="saisie" hidden>
-        <label for="commande">harrison@upc:~$</label>
-        <input id="commande" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="help">
-      </form>
-      <div class="keys" id="raccourcis" hidden>
-        <button type="button" data-cmd="help">help</button>
-        <button type="button" data-cmd="blast">blast</button>
-        <button type="button" data-cmd="stage">stage</button>
-        <button type="button" data-cmd="contact">contact</button>
+      <div>
+        <dt>Que se <span class="bloc">passe-t-il</span> sur nos machines&nbsp;?</dt>
+        <dd>J'ai créé un outil qui surveille un ordinateur et signale les programmes ou les connexions suspectes.</dd>
       </div>
-    </div>
+      <div>
+        <dt>Où sont nos points faibles&nbsp;?</dt>
+        <dd>J'apprends à chercher les failles comme le ferait un pirate, mais sur des plateformes d'entraînement légales, pour savoir ensuite les corriger.</dd>
+      </div>
+      <div>
+        <dt>Qui peut créer l'outil qui nous manque&nbsp;?</dt>
+        <dd>Je développe aussi des applications complètes, de l'écran que vous voyez jusqu'à la base de données derrière.</dd>
+      </div>
+    </dl>
   </section>
 
-  <section id="projets">
-    <h2>Projets</h2>
+  <section id="realisations">
+    <h2>Ce que j'ai déjà construit</h2>
 
-    <article class="feature">
-      <div>
-        <h3>blast</h3>
-        <p class="stack">Go, Python, SQLite, YARA</p>
-        <p>Un moniteur de sécurité pour Linux qui tient dans le terminal. Il suit les processus et les connexions réseau, applique des règles de détection et garde un historique pour l'analyse forensic.</p>
-        <ul>
-          <li>Détection par règles YARA et règles YAML</li>
-          <li>Exports JSON, CSV, STIX et HTML</li>
-          <li>Agent d'analyse en Python, compatible OpenAI, Claude, Ollama et OpenRouter</li>
-          <li>Tests automatisés avec GitHub Actions</li>
-        </ul>
-        <p><a href="https://github.com/Lemillion24/blast">Voir le code de blast</a></p>
+    <article class="projet">
+      <div class="texte">
+        <h3>Une alarme pour ordinateur</h3>
+        <p>Une maison a une alarme. Un ordinateur en a besoin aussi. <strong>blast</strong> observe ce qui tourne sur la machine, repère ce qui sort de l'ordinaire et garde une trace pour comprendre ce qui s'est passé.</p>
+        <details>
+          <summary>Détails pour les techniciens</summary>
+          <p>Go, Python, SQLite, YARA. Interface terminal, règles YARA et YAML, exports JSON, CSV, STIX et HTML, agent d'analyse compatible OpenAI, Claude, Ollama et OpenRouter, tests automatisés.</p>
+          <p><a href="https://github.com/Lemillion24/blast">Code de blast sur GitHub</a></p>
+        </details>
       </div>
       <figure>
-        <pre aria-label="Schéma de l'interface de blast&nbsp;: onglets Monitoring, Réseau, Sécurité, Forensic et Logs, jauges CPU, RAM et disque, liste des processus"><b>Monitoring</b>  Réseau  Sécurité  Forensic  Logs
-────────────────────────────────────────────
-CPU   <i>██████</i>░░░░░░░░░░░░░░░░  27.3 %
-RAM   <i>███████████</i>░░░░░░░░░░░  8.2/16 Go
-Disk  <i>█████</i>░░░░░░░░░░░░░░░░░  120/512 Go
-
-PID     NOM            CPU%    MEM(Mo)
-1234    firefox        12.4    412.0
-5678    code            8.1    280.3
-────────────────────────────────────────────
-<u>⚠ 2 alertes</u>      [Tab] Changer  [q] Quitter</pre>
-        <figcaption>Schéma de l'interface, avec des valeurs d'exemple</figcaption>
+        <ul class="veille">
+          <li><span>Navigateur internet</span><b>Normal</b></li>
+          <li><span>Traitement de texte</span><b>Normal</b></li>
+          <li class="alerte"><span>Programme inconnu qui contacte l'extérieur</span><b>À vérifier</b></li>
+          <li><span>Lecteur de musique</span><b>Normal</b></li>
+        </ul>
+        <figcaption>Illustration simplifiée de ce que fait blast</figcaption>
       </figure>
     </article>
 
-    <div class="pair">
-      <article>
-        <h3>Gestion de parking</h3>
-        <p class="stack">FastAPI, React, PostgreSQL, Docker</p>
-        <p>Réalisé pendant mon stage chez Vodacom Congo. Une API calcule les tarifs et gère les entrées, les sorties et les paiements. Trois interfaces servent l'agent, le client et l'administrateur.</p>
-      </article>
-      <article>
-        <h3>Archgen</h3>
-        <p class="stack">Python</p>
-        <p>Un outil en ligne de commande qui crée la structure de départ d'un projet&nbsp;: Django, Laravel, Symfony, React, Vue ou Express. Il peut aussi chiffrer le projet généré avec un mot de passe.</p>
-        <p><a href="https://github.com/Lemillion24/Archgen">Voir le code d'Archgen</a></p>
-      </article>
-    </div>
+    <article class="projet inverse">
+      <div class="texte">
+        <h3>Un parking qui calcule tout seul</h3>
+        <p>Pendant mon stage chez Vodacom Congo, j'ai développé une application de gestion de parking. L'agent enregistre l'arrivée d'une voiture, le système calcule le prix, et le responsable suit l'activité.</p>
+        <details>
+          <summary>Détails pour les techniciens</summary>
+          <p>API REST en Python (FastAPI), PostgreSQL, trois interfaces React et TypeScript, Docker et Nginx. Mots de passe hachés et limitation des tentatives de connexion.</p>
+        </details>
+      </div>
+      <figure>
+        <dl class="ticket">
+          <div><dt>Arrivée</dt><dd>08:00</dd></div>
+          <div><dt>Départ</dt><dd>10:00</dd></div>
+          <div class="total"><dt>À payer</dt><dd>1&nbsp;000&nbsp;FC</dd></div>
+        </dl>
+        <figcaption>Illustration, avec des valeurs d'exemple</figcaption>
+      </figure>
+    </article>
+
+    <article class="simple">
+      <h3>Un bon départ pour chaque projet</h3>
+      <div>
+        <p>Avant de coder, il faut ranger. <strong>Archgen</strong> pose quelques questions, puis prépare tous les dossiers et fichiers de base d'un nouveau projet informatique.</p>
+        <details>
+          <summary>Détails pour les techniciens</summary>
+          <p>Outil en ligne de commande en Python. Modèles pour Django, Laravel, Symfony, React, Vue et Express, avec chiffrement du projet en option.</p>
+          <p><a href="https://github.com/Lemillion24/Archgen">Code d'Archgen sur GitHub</a></p>
+        </details>
+      </div>
+    </article>
   </section>
 
   <section id="jeux">
-    <h2>Jeux et 3D</h2>
-    <div class="games">
-      <article class="wide">
-        <img src="img/nyota.webp" width="1280" height="800" alt="Éditeur Nyota&nbsp;: un phare sur une île flottante, avec la liste des objets à gauche et l'inspecteur à droite" loading="lazy">
-        <h3>Nyota Engine</h3>
-        <p class="stack">C++20, Vulkan, Lua</p>
-        <p>Un moteur de jeu 3D avec son éditeur en français et un export de jeu autonome.</p>
+    <h2>Et pour le plaisir, je crée des mondes</h2>
+    <div class="mondes">
+      <article class="grand">
+        <img src="img/night-protocol.webp" width="1120" height="630" loading="lazy" alt="Un poste de sécurité sombre, avec un vieil ordinateur allumé et une porte blindée">
+        <h3>Night Protocol</h3>
+        <p>Un jeu d'horreur en développement. Vous êtes gardien de nuit, face à des caméras, et quelque chose a changé.</p>
       </article>
       <article>
-        <img src="img/night-protocol.webp" width="1120" height="630" alt="Night Protocol&nbsp;: un poste de sécurité sombre avec un vieil ordinateur allumé et une porte blindée" loading="lazy">
-        <h3>Night Protocol</h3>
-        <p class="stack">Godot 4, en développement</p>
-        <p>Un jeu d'horreur&nbsp;: une nuit de garde devant des caméras, où il faut repérer ce qui a changé.</p>
+        <img src="img/nyota.webp" width="1280" height="800" loading="lazy" alt="L'éditeur de Nyota, avec le phare au centre et les réglages autour">
+        <h3>Nyota</h3>
+        <p>Un logiciel pour fabriquer des jeux en 3D. Le phare de cette page en sort.</p>
       </article>
-      <article class="icon">
-        <img src="img/memory-rush.webp" width="560" height="574" alt="Icône de Memory Rush&nbsp;: un cerveau à lunettes de soleil qui tient une carte" loading="lazy">
-        <h3>Memory Rush</h3>
-        <p class="stack">Godot 4</p>
-        <p>Un jeu de mémoire en 2D&nbsp;: 8 mondes, 96 niveaux et 48 défis.</p>
+      <article class="icone">
+        <img src="img/memory-rush.webp" width="560" height="574" loading="lazy" alt="Un cerveau à lunettes de soleil qui tient une carte à jouer">
+        <div>
+          <h3>Memory Rush</h3>
+          <p>Un jeu de mémoire coloré de 96 niveaux.</p>
+        </div>
       </article>
     </div>
-    <p class="note">Le code de ces jeux est privé. Je développe avec des assistants IA comme Claude Code et OpenCode.</p>
+    <p class="note">Je développe avec l'aide d'assistants IA comme Claude Code et OpenCode.</p>
   </section>
 
   <section id="parcours">
-    <h2>Parcours</h2>
-    <ol class="path">
+    <h2>Mon parcours</h2>
+    <ol class="etapes">
       <li>
-        <p class="date">en cours</p>
-        <div><h3>Licence en informatique, 4<sup>e</sup> année (L4)</h3><p>Université Protestante au Congo (UPC), Kinshasa</p></div>
+        <p class="date">Aujourd'hui</p>
+        <div><h3>4<sup>e</sup> année de licence (L4) en sécurité informatique</h3><p>Université Protestante au Congo (UPC), Kinshasa</p></div>
       </li>
       <li>
-        <p class="date">mai – juin 2026</p>
-        <div><h3>Stagiaire en informatique, Vodacom Congo</h3><p>Développement d'une application de gestion de parking. Administration d'Active Directory&nbsp;: création de comptes, gestion des groupes et des privilèges, stratégies de groupe (GPO).</p></div>
+        <p class="date">Mai – juin 2026</p>
+        <div><h3>Stage chez Vodacom Congo</h3><p>Gestion des comptes, des groupes et des droits d'accès (Active Directory, GPO), et développement d'une application de parking.</p></div>
       </li>
       <li>
         <p class="date">2022</p>
         <div><h3>Baccalauréat</h3><p>Complexe scolaire La Borne</p></div>
       </li>
     </ol>
-  </section>
-
-  <section id="competences">
-    <h2>Compétences</h2>
-    <dl class="skills">
-      <div><dt>Sécurité</dt><dd>Pentest en CTF (TryHackMe, Root-Me, Hack The Box), règles YARA, surveillance réseau, analyse forensic</dd></div>
-      <div><dt>Systèmes</dt><dd>Linux (Arch), Active Directory (comptes, groupes, GPO), Docker, ligne de commande</dd></div>
-      <div><dt>Langages</dt><dd>Python, Go, TypeScript, JavaScript, PHP, C++, GDScript, HTML/CSS</dd></div>
-      <div><dt>Web et données</dt><dd>FastAPI, React, PostgreSQL, SQLite</dd></div>
-      <div><dt>Création</dt><dd>Godot, génération d'images et de vidéos avec ComfyUI</dd></div>
-      <div><dt>Langues</dt><dd>Français courant, anglais intermédiaire (conversation simple)</dd></div>
-    </dl>
-  </section>
-
-  <section id="contact" class="contact">
-    <h2>Contact</h2>
-    <p class="lead">Vous cherchez un stagiaire en cybersécurité&nbsp;? Écrivez-moi.</p>
-    <p><a class="mail" href="mailto:harrissonbageya85@gmail.com">harrissonbageya85@gmail.com</a></p>
-    <p class="actions">
-      <a class="btn" href="CV-Harrison-Bageya.pdf">CV en PDF</a>
-      <a class="btn" href="https://github.com/Lemillion24">GitHub</a>
-    </p>
+    <p class="langues">Je parle français couramment, et je tiens une conversation simple en anglais.</p>
   </section>
 </main>
+
+<footer id="contact">
+  <h2>Un stage à proposer&nbsp;?</h2>
+  <p><a class="mail" href="mailto:harrissonbageya85@gmail.com">harrissonbageya85@gmail.com</a></p>
+  <div class="actions">
+    <a class="btn" href="CV-Harrison-Bageya.pdf">Voir mon CV</a>
+    <a class="btn" href="https://github.com/Lemillion24">GitHub</a>
+    <button class="btn" id="ouvrir-terminal" type="button" hidden>Mode terminal</button>
+  </div>
+</footer>
+
+<dialog id="terminal" aria-label="Mode terminal">
+  <div class="tete"><span>harrison@upc</span><button id="fermer-terminal" type="button">Fermer</button></div>
+  <div class="sortie" id="sortie" role="log" aria-live="polite" tabindex="0" aria-label="Sortie du terminal">
+    <p class="cmd">whoami</p>
+    <p>harrison, étudiant en sécurité informatique, Kinshasa</p>
+    <p>Tape help pour voir les commandes.</p>
+  </div>
+  <form id="saisie">
+    <label for="commande">$</label>
+    <input id="commande" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="help" aria-label="Commande">
+  </form>
+</dialog>
 
 <script src="script.js" defer></script>
 </body>
