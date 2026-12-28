@@ -24,7 +24,7 @@ body {
   width: 210mm;
   min-height: 297mm;
   margin: 24px auto;
-  padding: 15mm 16mm 13mm;
+  padding: 13mm 16mm 12mm;
   background: #fff;
 }
 
@@ -41,7 +41,7 @@ section {
   display: grid;
   grid-template-columns: 31mm 1fr;
   gap: 0 5mm;
-  padding: 4.2mm 0;
+  padding: 3.5mm 0;
   border-bottom: 0.5pt solid var(--rule);
 }
 section:last-child { border-bottom: 0; padding-bottom: 0; }
