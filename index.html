@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Harrison Bageya Kimbembi, étudiant en cybersécurité</title>
+<meta name="description" content="Portfolio de Harrison Bageya Kimbembi, étudiant en informatique à l'UPC (Kinshasa), en recherche de stage en cybersécurité.">
+<meta property="og:title" content="Harrison Bageya Kimbembi">
+<meta property="og:description" content="Étudiant en informatique, en recherche de stage en cybersécurité.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d1719">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<nav class="bar" aria-label="Sections">
+  <a class="brand" href="#top">harrison@upc:~$</a>
+  <ul>
+    <li><a href="#projets">projets</a></li>
+    <li><a href="#jeux">jeux</a></li>
+    <li><a href="#parcours">parcours</a></li>
+    <li><a href="#competences">compétences</a></li>
+    <li><a href="#contact">contact</a></li>
+  </ul>
+</nav>
+
+<main id="contenu">
+  <section class="hero" id="top">
+    <div class="intro">
+      <h1>Harrison Bageya Kimbembi</h1>
+      <p class="lead">Étudiant en informatique, je m'entraîne au pentest et je code mes propres outils de sécurité sous Linux.</p>
+      <p>Je cherche un <strong>stage en cybersécurité</strong>&nbsp;: audit, défense des systèmes ou développement sécurisé.</p>
+      <p class="actions">
+        <a class="btn primary" href="CV-Harrison-Bageya.pdf">Voir mon CV (PDF)</a>
+        <a class="btn" href="mailto:harrissonbageya85@gmail.com">M'écrire</a>
+      </p>
+    </div>
+
+    <div class="term" id="terminal" role="group" aria-label="Terminal interactif">
+      <div class="out" id="sortie" role="log" aria-live="polite" tabindex="0" aria-label="Sortie du terminal">
+        <p class="cmd">whoami</p>
+        <p>harrison, étudiant en L4 à l'UPC, Kinshasa</p>
+        <p class="cmd">ls</p>
+        <p>projets  jeux  parcours  competences  contact  cv</p>
+      </div>
+      <form id="saisie" hidden>
+        <label for="commande">harrison@upc:~$</label>
+        <input id="commande" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="help">
+      </form>
+      <div class="keys" id="raccourcis" hidden>
+        <button type="button" data-cmd="help">help</button>
+        <button type="button" data-cmd="blast">blast</button>
+        <button type="button" data-cmd="stage">stage</button>
+        <button type="button" data-cmd="contact">contact</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+
+    <article class="feature">
+      <div>
+        <h3>blast</h3>
+        <p class="stack">Go, Python, SQLite, YARA</p>
+        <p>Un moniteur de sécurité pour Linux qui tient dans le terminal. Il suit les processus et les connexions réseau, applique des règles de détection et garde un historique pour l'analyse forensic.</p>
+        <ul>
+          <li>Détection par règles YARA et règles YAML</li>
+          <li>Exports JSON, CSV, STIX et HTML</li>
+          <li>Agent d'analyse en Python, compatible OpenAI, Claude, Ollama et OpenRouter</li>
+          <li>Tests automatisés avec GitHub Actions</li>
+        </ul>
+        <p><a href="https://github.com/Lemillion24/blast">Voir le code de blast</a></p>
+      </div>
+      <figure>
+        <pre aria-label="Schéma de l'interface de blast&nbsp;: onglets Monitoring, Réseau, Sécurité, Forensic et Logs, jauges CPU, RAM et disque, liste des processus"><b>Monitoring</b>  Réseau  Sécurité  Forensic  Logs
+────────────────────────────────────────────
+CPU   <i>██████</i>░░░░░░░░░░░░░░░░  27.3 %
+RAM   <i>███████████</i>░░░░░░░░░░░  8.2/16 Go
+Disk  <i>█████</i>░░░░░░░░░░░░░░░░░  120/512 Go
+
+PID     NOM            CPU%    MEM(Mo)
+1234    firefox        12.4    412.0
+5678    code            8.1    280.3
+────────────────────────────────────────────
+<u>⚠ 2 alertes</u>      [Tab] Changer  [q] Quitter</pre>
+        <figcaption>Schéma de l'interface, avec des valeurs d'exemple</figcaption>
+      </figure>
+    </article>
+
+    <div class="pair">
+      <article>
+        <h3>Gestion de parking</h3>
+        <p class="stack">FastAPI, React, PostgreSQL, Docker</p>
+        <p>Réalisé pendant mon stage chez Vodacom Congo. Une API calcule les tarifs et gère les entrées, les sorties et les paiements. Trois interfaces servent l'agent, le client et l'administrateur.</p>
+      </article>
+      <article>
+        <h3>Archgen</h3>
+        <p class="stack">Python</p>
+        <p>Un outil en ligne de commande qui crée la structure de départ d'un projet&nbsp;: Django, Laravel, Symfony, React, Vue ou Express. Il peut aussi chiffrer le projet généré avec un mot de passe.</p>
+        <p><a href="https://github.com/Lemillion24/Archgen">Voir le code d'Archgen</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="jeux">
+    <h2>Jeux et 3D</h2>
+    <div class="games">
+      <article class="wide">
+        <img src="img/nyota.webp" width="1280" height="800" alt="Éditeur Nyota&nbsp;: un phare sur une île flottante, avec la liste des objets à gauche et l'inspecteur à droite" loading="lazy">
+        <h3>Nyota Engine</h3>
+        <p class="stack">C++20, Vulkan, Lua</p>
+        <p>Un moteur de jeu 3D avec son éditeur en français et un export de jeu autonome.</p>
+      </article>
+      <article>
+        <img src="img/night-protocol.webp" width="1120" height="630" alt="Night Protocol&nbsp;: un poste de sécurité sombre avec un vieil ordinateur allumé et une porte blindée" loading="lazy">
+        <h3>Night Protocol</h3>
+        <p class="stack">Godot 4, en développement</p>
+        <p>Un jeu d'horreur&nbsp;: une nuit de garde devant des caméras, où il faut repérer ce qui a changé.</p>
+      </article>
+      <article class="icon">
+        <img src="img/memory-rush.webp" width="560" height="574" alt="Icône de Memory Rush&nbsp;: un cerveau à lunettes de soleil qui tient une carte" loading="lazy">
+        <h3>Memory Rush</h3>
+        <p class="stack">Godot 4</p>
+        <p>Un jeu de mémoire en 2D&nbsp;: 8 mondes, 96 niveaux et 48 défis.</p>
+      </article>
+    </div>
+    <p class="note">Le code de ces jeux est privé. Je développe avec des assistants IA comme Claude Code et OpenCode.</p>
+  </section>
+
+  <section id="parcours">
+    <h2>Parcours</h2>
+    <ol class="path">
+      <li>
+        <p class="date">en cours</p>
+        <div><h3>Licence en informatique, 4<sup>e</sup> année (L4)</h3><p>Université Protestante au Congo (UPC), Kinshasa</p></div>
+      </li>
+      <li>
+        <p class="date">mai – juin 2026</p>
+        <div><h3>Stagiaire en informatique, Vodacom Congo</h3><p>Développement d'une application de gestion de parking et travaux sur Active Directory.</p></div>
+      </li>
+      <li>
+        <p class="date">2022</p>
+        <div><h3>Baccalauréat</h3><p>Complexe scolaire La Borne</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <dl class="skills">
+      <div><dt>Sécurité</dt><dd>Pentest en CTF (TryHackMe, Root-Me, Hack The Box), règles YARA, surveillance réseau, analyse forensic</dd></div>
+      <div><dt>Systèmes</dt><dd>Linux (Arch), Active Directory, Docker, ligne de commande</dd></div>
+      <div><dt>Langages</dt><dd>Python, Go, TypeScript, JavaScript, PHP, C++, GDScript, HTML/CSS</dd></div>
+      <div><dt>Web et données</dt><dd>FastAPI, React, PostgreSQL, SQLite</dd></div>
+      <div><dt>Création</dt><dd>Godot, génération d'images et de vidéos avec ComfyUI</dd></div>
+      <div><dt>Langues</dt><dd>Français, anglais</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p class="lead">Vous cherchez un stagiaire en cybersécurité&nbsp;? Écrivez-moi.</p>
+    <p><a class="mail" href="mailto:harrissonbageya85@gmail.com">harrissonbageya85@gmail.com</a></p>
+    <p class="actions">
+      <a class="btn" href="CV-Harrison-Bageya.pdf">CV en PDF</a>
+      <a class="btn" href="https://github.com/Lemillion24">GitHub</a>
+    </p>
+  </section>
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
