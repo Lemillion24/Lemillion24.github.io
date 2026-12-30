@@ -1,4 +1,4 @@
-/* CV : une page A4, imprimable. Le PDF est généré depuis cv.html (voir build-pdf.sh). */
+/* CV sobre, sans image : une page A4, imprimable. Le PDF est généré depuis cv.html (voir build-pdf.sh). */
 @page { size: A4; margin: 0; }
 
 @font-face { font-family: "Cantarell CV"; src: url("fonts/cantarell-400.woff") format("woff"); font-weight: 400; }
@@ -6,79 +6,64 @@
 @font-face { font-family: "Cantarell CV"; src: url("fonts/cantarell-800.woff") format("woff"); font-weight: 800; }
 
 :root {
-  --encre: #131a38;
-  --doux: #454c6e;
-  --nuit: #0c1230;
-  --rouge: #b8241d;
-  --lumiere: #ffd862;
-  --pale: #eef0fa;
+  --encre: #1a1d29;
+  --doux: #50566b;
+  --trait: #d3d7e2;
+  --marine: #1c2f63;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
-  font: 10.2pt/1.48 "Cantarell CV", Cantarell, "Segoe UI", system-ui, sans-serif;
+  font: 9.6pt/1.42 "Cantarell CV", Cantarell, "Segoe UI", system-ui, sans-serif;
   color: var(--encre);
-  background: #d9dcec;
+  background: #e4e6ec;
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
 
-.page { width: 210mm; height: 297mm; margin: 24px auto; display: flex; flex-direction: column; overflow: hidden; background: #fff; }
+.page { width: 210mm; min-height: 297mm; margin: 24px auto; padding: 14mm 17mm 13mm; background: #fff; }
 
 a { color: inherit; text-decoration: none; }
 a:hover, a:focus-visible { text-decoration: underline; }
 sup { font-size: 0.7em; line-height: 0; }
-h1, h2, h3 { font-weight: 800; line-height: 1.15; letter-spacing: -0.015em; }
 
-header { position: relative; flex: none; height: 62mm; color: var(--nuit); }
-header img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; }
-.identite { position: relative; padding: 11mm 0 0 14mm; }
-h1 { font-size: 27pt; line-height: 1.02; }
-h1 span { display: block; }
-.role { margin-top: 3mm; font-size: 13pt; font-weight: 700; line-height: 1.3; }
-.dispo { width: fit-content; margin-top: 3.5mm; padding: 1.6mm 3.2mm; border-radius: 1.2mm; background: var(--nuit); color: var(--lumiere); font-size: 10pt; font-weight: 700; line-height: 1.3; }
+header { padding-bottom: 4mm; border-bottom: 2pt solid var(--marine); }
+h1 { font-size: 25pt; font-weight: 800; line-height: 1.1; letter-spacing: -0.015em; color: var(--marine); }
+.role { margin-top: 1.2mm; font-size: 13pt; line-height: 1.35; }
+.contact { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1mm 6mm; margin-top: 3mm; list-style: none; color: var(--doux); }
 
-.contact { flex: none; display: flex; justify-content: space-between; gap: 4mm; padding: 2.6mm 14mm; list-style: none; background: var(--nuit); color: #fff; font-size: 9.6pt; font-weight: 700; line-height: 1.4; }
+section { display: grid; grid-template-columns: 30mm 1fr; gap: 0 6mm; padding: 3.6mm 0; border-bottom: 0.5pt solid var(--trait); }
+section:last-child { border-bottom: 0; padding-bottom: 0; }
 
-.corps { flex: 1; display: grid; grid-template-columns: 1fr 63mm; }
-.principal { padding: 7mm 8mm 0 14mm; }
-.cote { padding: 7mm 11mm 0 7mm; background: var(--pale); }
+h2 { font-size: 11.5pt; font-weight: 800; line-height: 1.3; color: var(--marine); }
+h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; font-size: 10.4pt; font-weight: 700; line-height: 1.4; }
+.when { flex: none; font-size: 9.6pt; font-weight: 400; color: var(--doux); }
 
-section + section { margin-top: 6mm; }
-h2 { margin-bottom: 2mm; font-size: 15pt; color: var(--rouge); }
-h3 { font-size: 11.8pt; }
-article + article { margin-top: 4mm; }
-.lieu { color: var(--doux); }
-.lieu strong { color: var(--encre); }
-article ul { margin-top: 0.8mm; padding-left: 4mm; }
-article li { margin-top: 0.7mm; }
-article li::marker { color: var(--rouge); }
+article + article { margin-top: 2.8mm; }
+article ul { margin-top: 0.6mm; padding-left: 4mm; }
+article li { margin-top: 0.5mm; }
+article li::marker { color: var(--marine); }
+.link { color: var(--doux); }
 
-.cote { font-size: 9.8pt; }
-.cote h3 { margin-top: 2.8mm; font-size: 10.4pt; }
-.cote h2 + h3 { margin-top: 0; }
+dl { display: grid; grid-template-columns: 28mm 1fr; gap: 0.7mm 2mm; }
+dt { font-weight: 700; }
 
 @media print {
   body { background: #fff; }
-  .page { margin: 0; }
+  .page { margin: 0; height: 297mm; min-height: 0; overflow: hidden; }
 }
 
 @media screen and (max-width: 820px) {
   body { font-size: 16px; background: #fff; }
-  .page { width: auto; height: auto; margin: 0; }
-  header { height: auto; padding-bottom: 63vw; background: #6886ba; }
-  header img { top: auto; height: 62vw; }
-  .identite { padding: 24px 20px 0; }
-  h1 { font-size: 32px; }
-  .role { font-size: 19px; }
-  .dispo { padding: 8px 12px; border-radius: 6px; font-size: 16px; }
-  .contact { flex-wrap: wrap; gap: 4px 20px; padding: 14px 20px; font-size: 15px; }
-  .corps { grid-template-columns: minmax(0, 1fr); }
-  .principal, .cote { padding: 28px 20px; font-size: 16px; }
-  h2 { font-size: 24px; }
-  h3, .cote h3 { font-size: 18px; }
-  .cote h3 { margin-top: 12px; }
-  section + section { margin-top: 28px; }
-  article + article { margin-top: 20px; }
+  .page { width: auto; min-height: 0; margin: 0; padding: 28px 20px 40px; }
+  h1 { font-size: 30px; }
+  .role { font-size: 18px; }
+  .contact { flex-direction: column; gap: 4px; margin-top: 14px; }
+  section { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 22px 0; }
+  h2 { font-size: 20px; }
+  h3 { flex-wrap: wrap; justify-content: flex-start; gap: 0 12px; font-size: 17px; }
+  .when { font-size: 15px; }
+  dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  dd { margin-bottom: 8px; }
 }
